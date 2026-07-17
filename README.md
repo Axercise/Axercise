@@ -11,3 +11,4 @@ My name is Bank just a (poor)nior Developer
 - Qwen CLi
 might be a joke :D
 iaiheioawe
+kajoaeowewoe
