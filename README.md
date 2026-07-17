@@ -9,4 +9,5 @@ My name is Bank just a (poor)nior Developer
 - Antigravity
 - Codex
 - Qwen CLi
-(might be a joke :D)
+might be a joke :D
+iaiheioawe
