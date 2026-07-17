@@ -1,6 +1,6 @@
 # Who Am i ?
 
-My name is back just a (poor)nior Developer
+My name is Bank just a (poor)nior Developer
 
 ## Stack
 
@@ -9,3 +9,4 @@ My name is back just a (poor)nior Developer
 - Antigravity
 - Codex
 - Qwen CLi
+(might be a joke :D)
