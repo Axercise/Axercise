@@ -26,8 +26,6 @@ I build tools and applications designed to make life easier and more efficient. 
 * **[Focus Guard Extension]** 
   *A handy tool designed to protect you from any distraction, You can manage and blocks any distraction from chrome by yourself just in click*
 
-*(Note: Feel free to update the bracketed text with your actual project names and descriptions!)*
-
 ---
 
 ### 💡 My Workflow
