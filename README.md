@@ -1,5 +1,5 @@
 # Tammdon Suksa
-### IT KMITL24 - Road to Software Engineer
+### IT24 KMITL - Road to Software Engineer
 
 > *"Do whatever you want. Build what you imagine. Just make it happen."*
 
@@ -19,16 +19,12 @@ Welcome to my digital space. I am a builder, a learner, and a dreamer who believ
 I build tools and applications designed to make life easier and more efficient. Here are some of my works tailored for everyday users:
 
 #### 🌐 Web Applications
-* **[Your Web App Name]** 
-  *A clean and intuitive web platform that helps users [explain the main benefit, e.g., organize their daily tasks effortlessly].*
-* **[Your Portfolio Website]** 
-  *My personal digital hub to showcase my journey, projects, and thoughts.*
+* **[Axercise Workspace]** 
+  *A clean and intuitive web platform that helps users Empowering users to organize their studies, work, and ideas—all in a single workspace.*
 
 #### 🛠️ Utility Apps
-* **[Your Utility App Name]** 
-  *A handy tool designed to [explain what it simplifies, e.g., automate boring repetitive tasks], giving you more time for what matters.*
-* **[Another App Name]** 
-  *Solving [specific problem] with a simple, user-friendly interface.*
+* **[Focus Guard Extension]** 
+  *A handy tool designed to protect you from any distraction, You can manage and blocks any distraction from chrome by yourself just in click*
 
 *(Note: Feel free to update the bracketed text with your actual project names and descriptions!)*
 
@@ -42,10 +38,8 @@ I don't just write code; I collaborate with AI. My development process is an **A
 ### 🔗 Let's Connect
 Join me on my journey to becoming a Software Engineer and an Influencer. Let's learn and grow together!
 
-* 📸 **Instagram / TikTok:** [@YourHandle](#) - *Follow my daily life and tech insights.*
-* 💼 **LinkedIn:** [Tammdon Suksa](#) - *Professional updates and networking.*
-* 🐙 **GitHub:** [@YourHandle](#) - *Explore my code and projects.*
-* 🐦 **Twitter / X:** [@YourHandle](#) - *Quick thoughts and tech trends.*
+* 📸 **Instagram:** [\_b4nke\_](#) - *Follow my daily life and tech insights.*
+* 🐙 **GitHub:** [Axercise](#) - *Explore my code and projects.*
 
 ---
 
